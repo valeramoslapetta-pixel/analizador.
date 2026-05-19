@@ -1,0 +1,3 @@
+funcion prueba() {
+    variable$Invalida = 10;
+}
