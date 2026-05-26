@@ -8,5 +8,5 @@ Se necesita tener instalado [Node.js](https://nodejs.org/) (versión v24 o super
 
 1. Clonar este repositorio e ingresar a la carpeta del proyecto:
    ```bash
-   git clone <PEGAR_TU_URL_ACÁ>
+   git clone <https://github.com/valeramoslapetta-pixel/analizador..git>
    cd analizador-antlr/proyecto
